@@ -1,6 +1,6 @@
 cask "fastflow" do
-  version "0.2.0"
-  sha256 "e768970cfb0fb5677902662cef17714ebfba98c908f09d63a77cb80199d1e7db"
+  version "0.2.1"
+  sha256 "6583174ef1e98abea935f74d81e6741d5700db5db85ed21092b9393f4d130fef"
 
   url "https://github.com/excsn/fastflow/releases/download/v#{version}/fastflow-#{version}.dmg"
   name "fastflow"
